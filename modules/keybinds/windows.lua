@@ -9,15 +9,15 @@ WindowBinds = {
 	{ "J", constants.system.window.togglesplit }, -- dwindle only
 
 	-- Move focus with MainMod + arrow keys
-	{ "left", constants.system.window.move.left },
-	{ "right", constants.system.window.move.right },
-	{ "up", constants.system.window.move.up },
-	{ "down", constants.system.window.move.up },
+	{ "left", constants.system.window.focus.left },
+	{ "right", constants.system.window.focus.right },
+	{ "up", constants.system.window.focus.up },
+	{ "down", constants.system.window.focus.up },
 
-	{ "ALT + left", constants.system.window.focus.left },
-	{ "ALT + right", constants.system.window.focus.right },
-	{ "ALT + up", constants.system.window.focus.up },
-	{ "ALT + down", constants.system.window.focus.down },
+	{ "ALT + left", constants.system.window.move.left },
+	{ "ALT + right", constants.system.window.move.right },
+	{ "ALT + up", constants.system.window.move.up },
+	{ "ALT + down", constants.system.window.move.down },
 
 	-- Scrolling workspace binds
 	{ "mouse_down", constants.system.window.focus.scrolling.right },

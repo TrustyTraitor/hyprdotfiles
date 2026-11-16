@@ -29,7 +29,22 @@ local constants = {
 				restart = hl.dsp.exec_cmd("qs kill || uwsm app -- qs -d"),
 			},
 		},
-		workspaces = {},
+		workspaces = {
+			social = {
+				name = "name:discord",
+			},
+			games = {
+				name = "name:games",
+			},
+			special = {
+				wowapps = {
+					name = "special:wowapps",
+				},
+				magic = {
+					name = "special:magic",
+				},
+			},
+		},
 		window = {
 			close = hl.dsp.window.close(),
 			fullscreen = hl.dsp.window.fullscreen({ action = "toggle" }),
