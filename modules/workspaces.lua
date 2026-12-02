@@ -41,7 +41,7 @@ hl.workspace_rule({
 hl.window_rule({ match = { title = "Steam" }, workspace = "name:games" })
 hl.window_rule({ match = { title = "^Heroic.*$" }, workspace = "name:games" })
 hl.window_rule({ match = { class = "gamescope" }, workspace = "name:games" })
-hl.window_rule({ match = { tag = "proton-game" }, workspace = "name:games" })
+hl.window_rule({ match = { xdg_tag = "proton-game" }, workspace = "name:games" })
 
 hl.workspace_rule({
 	workspace = "special:wowapps",

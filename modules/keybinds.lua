@@ -13,3 +13,5 @@ bindings.CreateBindings(AppBinds)
 bindings.CreateBindings(WorkspaceBinds)
 bindings.CreateBindings(WindowBinds)
 bindings.CreateBindings(UtilityBinds)
+
+bindings.CreateSubmap("window_control", MainMod .. " + W", WindowControlBinds)

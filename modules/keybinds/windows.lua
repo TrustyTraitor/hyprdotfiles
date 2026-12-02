@@ -4,8 +4,6 @@ local constants = require("modules.systems.constants")
 WindowBinds = {
 	{ "C", constants.system.window.close },
 
-	{ "SHIFT + V", constants.system.window.fullscreen },
-	{ "V", constants.system.window.float },
 	{ "J", constants.system.window.togglesplit }, -- dwindle only
 
 	-- Move focus with MainMod + arrow keys
@@ -22,8 +20,13 @@ WindowBinds = {
 	-- Scrolling workspace binds
 	{ "mouse_down", constants.system.window.focus.scrolling.right },
 	{ "mouse_up", constants.system.window.focus.scrolling.left },
+}
 
+---@type Bind[]
+WindowControlBinds = {
+	{ "SHIFT + V", constants.system.window.fullscreen, useLeader = false },
+	{ "V", constants.system.window.float, useLeader = false },
 	-- Move/resize windows with MainMod + LMB/RMB and dragging
-	{ "mouse:272", constants.system.window.move.mouse, { mouse = true } },
-	{ "mouse:273", constants.system.window.resize.mouse, { mouse = true } },
+	{ "mouse:272", constants.system.window.move.mouse, { mouse = true }, useLeader = false },
+	{ "mouse:273", constants.system.window.resize.mouse, { mouse = true }, useLeader = false },
 }

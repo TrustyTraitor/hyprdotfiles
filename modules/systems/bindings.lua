@@ -9,6 +9,19 @@ function M.CreateBindings(bindings)
 	end
 end
 
+---@param submap string
+---@param submap_bind string
+---@param bindings Bind[]
+function M.CreateSubmap(submap, submap_bind, bindings)
+	hl.bind(submap_bind, hl.dsp.submap(submap))
+
+	hl.define_submap(submap, function()
+		M.CreateBindings(bindings)
+
+		hl.bind(submap_bind, hl.dsp.submap("reset"))
+	end)
+end
+
 ---@class Bind: {bind: string, action: function|HL.Dispatcher,  opts: {}?, useLeader: boolean?}
 M.Bind = {}
 
